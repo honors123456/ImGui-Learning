@@ -74,9 +74,3 @@ cmake --build build --config Release
 `toupcam.dll`、`opencv_world440.dll`（Release）/`opencv_world440d.dll`（Debug）、`opengl32.dll` 等。
 
 > 提示：Debug 版 OpenCV 明显偏慢，开后处理时预览会卡；实时预览请用 **Release** 构建。
-
-## 已知约束
-
-- OpenCV 路径与版本写死（`E:\opencv` / 4.4.0）。
-- `build/`、`bin/` 已被 `.gitignore` 排除（含超过 GitHub 100MB 限制的大 DLL），需本地自备。
-- 旋转 / ROI / 触发模式等逻辑已实现，但各机型 SDK 行为有差异，**建议接真机验证**。

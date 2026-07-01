@@ -1,0 +1,8 @@
+# 构建产物 / 运行时目录（可由 CMake 重新生成；含超过 GitHub 100MB 限制的大 DLL）
+/1-test/build/
+/1-test/bin/
+
+# IDE / 系统
+.vs/
+*.user
+Thumbs.db

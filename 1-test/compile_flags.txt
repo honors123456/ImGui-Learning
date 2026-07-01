@@ -1,0 +1,9 @@
+-Id:/Code/imgui_Test/include
+-Id:/Code/imgui_Test/imgui
+-Id:/Code/imgui_Test/imgui/backends
+-IE:/opencv/build/include
+-Id:/Code/imgui_Test/1-test/src
+-Id:/Code/imgui_Test/1-test/src/ui
+-Id:/Code/imgui_Test/1-test/src/device
+-xc++
+-std=c++17

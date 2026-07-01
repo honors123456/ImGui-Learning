@@ -2,6 +2,10 @@
 
 基于 **Dear ImGui + OpenGL** 的桌面相机控制上位机,驱动 **ToupTek(toupcam)工业相机**,提供实时预览、参数调节、拍照录像与 OpenCV 图像后处理。面向 Windows / MSVC,CMake 构建。
 
+![界面截图](docs/screenshot.png)
+
+> 真机运行(2048×2048 @ 42 FPS):左侧控制面板,右侧预览开启伪彩(Jet)+ OSD 叠层,底部实时直方图。
+
 ## 技术栈
 
 - **UI**:Dear ImGui(GLFW + OpenGL3 后端)
